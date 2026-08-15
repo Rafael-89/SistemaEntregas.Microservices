@@ -1,0 +1,80 @@
+[
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "GetEntregas",
+    "RelativePath": "Supplier/entregas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "CreateEntrega",
+    "RelativePath": "Supplier/entregas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SupplierService.Application.DTOs.CreateEntregaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "GetFornecedores",
+    "RelativePath": "Supplier/fornecedores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "CreateFornecedores",
+    "RelativePath": "Supplier/fornecedores",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SupplierService.Application.DTOs.CreateFornecedorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "GetProdutos",
+    "RelativePath": "Supplier/produtos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SupplierService.Controllers.SupplierController",
+    "Method": "CreateProdutos",
+    "RelativePath": "Supplier/produtos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SupplierService.Application.DTOs.CreateProdutoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

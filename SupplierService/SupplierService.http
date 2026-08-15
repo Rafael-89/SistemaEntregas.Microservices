@@ -1,0 +1,50 @@
+@SupplierService_HostAddress = https://localhost:7081
+
+### 1. Criar Fornecedor
+POST {{SupplierService_HostAddress}}/Supplier/fornecedores
+Content-Type: application/json
+
+{
+    "nome":"Fornecedor Logística Brasil",
+    "cnpj": "12.345.678/0001-99",
+    "email": "contato@logistica.com",
+    "telefone": "(21) 99999-9999"
+}
+
+
+### 2. Listas Fornecedores
+GET {{SupplierService_HostAddress}}/Supplier/fornecedores
+Accept: application/json
+
+
+### 3. Criar Produto
+POST {{SupplierService_HostAddress}}/Supplier/produtos
+Content-Type: application/json
+
+{
+    "nome":"Caixa de papelao",
+    "preco": 15.00,
+    "quantidadeEstoque": 100
+}
+
+
+### 4. Listas Produtos
+GET {{SupplierService_HostAddress}}/Supplier/entregas
+Accept: appliction/json
+
+
+### 5. Criar Entrega
+POST {{SupplierService_HostAddress}}/Supplier/entregas
+Content-Type: application/json
+{
+    "fornecedorId": 1,
+    "produtoId": 1,
+    "quantidade": 20,
+    "dataEntrega": "2026-07-23T06:00:00"
+
+}
+
+
+### 4. Listas Entregas
+GET {{SupplierService_HostAddress}}/Supplier/entregas
+Accept: appliction/json
