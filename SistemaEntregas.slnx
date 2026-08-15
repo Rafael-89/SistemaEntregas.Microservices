@@ -2,6 +2,6 @@
   <Folder Name="/Itens de Solução/">
     <File Path="README.md" />
   </Folder>
-  <Project Path="../SupplierService/SupplierService.csproj" />
-  <Project Path="AuthService.csproj" />
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="SupplierService/SupplierService.csproj" />
 </Solution>

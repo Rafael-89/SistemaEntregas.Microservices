@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "YCq63X7dGUg=",
+  "dgSpecHash": "tU3ETlj+OTk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\rafae\\source\\repos\\SupplierService\\SupplierService.csproj",
+  "projectFilePath": "C:\\Users\\rafae\\source\\repos\\SistemaEntregas.Microservices\\SupplierService\\SupplierService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\rafae\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\rafae\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
@@ -59,9 +59,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "O pacote 'Microsoft.OpenApi' 2.0.0 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "C:\\Users\\rafae\\source\\repos\\SupplierService\\SupplierService.csproj",
+      "projectPath": "C:\\Users\\rafae\\source\\repos\\SistemaEntregas.Microservices\\SupplierService\\SupplierService.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\rafae\\source\\repos\\SupplierService\\SupplierService.csproj",
+      "filePath": "C:\\Users\\rafae\\source\\repos\\SistemaEntregas.Microservices\\SupplierService\\SupplierService.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"
